@@ -38,7 +38,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     sudo \
     g++-14 \
     git \
+    ca-certificates \
     && rm -rf /var/lib/apt/lists/*
+
+RUN update-ca-certificates
 
 
 COPY --from=builder /work/install /usr/local/clang-p2996
