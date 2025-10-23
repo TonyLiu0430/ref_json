@@ -1,0 +1,24 @@
+{
+	"name": "C++ with Clang (p2996)",
+	"build": {
+		"dockerfile": "Dockerfile",
+		"context": ".."
+	},
+
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-vscode.cpptools-extension-pack",
+				"ms-vscode.cmake-tools",
+				"cheshirekow.cmake-format"
+			],
+			"settings": {
+				"C_Cpp.default.compilerPath": "/usr/local/clang-p2996/bin/clang++"
+			}
+		}
+	},
+	
+	"runArgs": ["--memory=4g"],
+
+	"postCreateCommand": "clang++ --version"
+}
